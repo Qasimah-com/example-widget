@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>متجر تجريبي — سماعات لاسلكية</title>
+  <style>
+    :root { color-scheme: light; --ink: #111827; --muted: #6b7280; --line: #e5e7eb; --accent: #0f6e56; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #f9fafb; line-height: 1.55; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .bar { max-width: 1080px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { font-weight: 800; font-size: 20px; letter-spacing: .01em; }
+    .toggle { font: inherit; padding: 8px 14px; border: 1px solid var(--line); background: #fff; border-radius: 999px; cursor: pointer; }
+    main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 60px; }
+    .product { display: grid; grid-template-columns: minmax(260px, 1fr) minmax(300px, 1.2fr); gap: 32px; align-items: start; }
+    .image { aspect-ratio: 1; border-radius: 18px; background: radial-gradient(circle at 30% 30%, #d1fae5, #0f6e56 70%, #064e3b); box-shadow: inset 0 0 60px rgba(0,0,0,.15); }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    .price { font-size: 26px; font-weight: 800; margin: 12px 0 14px; }
+    .money { display: inline-flex; align-items: baseline; gap: .15em; direction: ltr; unicode-bidi: isolate; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .money svg { height: .82em; width: auto; fill: currentColor; }
+    .muted { color: var(--muted); }
+    .field { margin: 18px 0; display: flex; align-items: center; gap: 12px; }
+    select, .cta { font: inherit; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+    .cta { background: var(--accent); color: #fff; border-color: var(--accent); font-weight: 700; cursor: pointer; padding: 12px 22px; }
+    section { margin-top: 44px; }
+    h2 { font-size: 20px; margin: 0 0 14px; }
+    .methods { display: grid; gap: 10px; max-width: 560px; }
+    .method { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .method input { margin: 0; }
+    .gallery { display: grid; gap: 18px; max-width: 640px; }
+    .gallery .label { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .note { font-size: 13px; color: var(--muted); }
+    .custom { border: 1px dashed var(--line); padding: 10px 12px; border-radius: 10px; background: #fff; }
+    .custom button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+    @media (max-width: 720px) { .product { grid-template-columns: 1fr; } }
+  </style>
+  <script>
+    window.qasimhaWidgetConfig = {
+      publicKey: 'pk_test_demo123',
+      lang: new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ar',
+      country: 'SA',
+      apiBaseUrl: location.origin,
+    };
+  </script>
+  <script defer src="/qasimha-widget.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand" data-ar="متجر تجريبي" data-en="Demo Store">متجر تجريبي</div>
+      <button class="toggle" id="lang-toggle" type="button" data-ar="English" data-en="العربية">English</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="product">
+      <div class="image" role="img" aria-label="product"></div>
+      <div>
+        <h1 data-ar="سماعات لاسلكية بخاصية عزل الضوضاء" data-en="Wireless noise-cancelling headphones">سماعات لاسلكية بخاصية عزل الضوضاء</h1>
+        <p class="muted" data-ar="بطارية تدوم 40 ساعة، شحن سريع، ضمان سنتين." data-en="40-hour battery, fast charging, two-year warranty.">بطارية تدوم 40 ساعة، شحن سريع، ضمان سنتين.</p>
+        <p class="price">
+          <span class="money" id="price">
+            <svg viewBox="0 0 1124.14 1256.39" role="img" aria-label="SAR" focusable="false"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg><span id="price-value">1,200</span>
+          </span>
+        </p>
+
+        <qasimha-widget id="main-summary" type="summary" amount="1200" inline-type="2"></qasimha-widget>
+
+        <div class="field">
+          <label for="qty" data-ar="الكمية" data-en="Quantity">الكمية</label>
+          <select id="qty">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+          </select>
+          <button class="cta" type="button" data-ar="أضف إلى السلة" data-en="Add to cart">أضف إلى السلة</button>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <h2 data-ar="طرق الدفع عند إتمام الشراء" data-en="Payment methods at checkout">طرق الدفع عند إتمام الشراء</h2>
+      <div class="methods">
+        <label class="method"><input type="radio" name="pm" checked> <span data-ar="بطاقة مدى / ائتمانية" data-en="mada / credit card">بطاقة مدى / ائتمانية</span></label>
+        <label class="method"><input type="radio" name="pm"> <span data-ar="الدفع عند الاستلام" data-en="Cash on delivery">الدفع عند الاستلام</span></label>
+        <qasimha-widget type="card-snippet"></qasimha-widget>
+      </div>
+    </section>
+
+    <section>
+      <qasimha-widget type="faq"></qasimha-widget>
+    </section>
+
+    <section>
+      <h2 data-ar="معرض الأنماط (للاختبار)" data-en="Inline-type gallery (for QA)">معرض الأنماط (للاختبار)</h2>
+      <div class="gallery">
+        <div>
+          <div class="label">inline-type="0" — custom template</div>
+          <div class="custom" dir="auto">
+            <qasimha-widget type="summary" amount="1200" inline-type="0">
+              <span data-ar="أو" data-en="or">أو</span>
+              <span data-qasimha="instalments"></span>
+              <span data-ar="دفعات ×" data-en="payments ×">دفعات ×</span>
+              <span data-qasimha="instalment-amount"></span>
+              <button type="button" data-qasimha="learn-more" data-ar="المزيد" data-en="Learn more">المزيد</button>
+            </qasimha-widget>
+          </div>
+        </div>
+        <div><div class="label">inline-type="1"</div><qasimha-widget type="summary" amount="1200" inline-type="1"></qasimha-widget></div>
+        <div><div class="label">inline-type="2"</div><qasimha-widget type="summary" amount="1200" inline-type="2"></qasimha-widget></div>
+        <div><div class="label">inline-type="3"</div><qasimha-widget type="summary" amount="1200" inline-type="3"></qasimha-widget></div>
+        <div><div class="label">inline-type="4"</div><qasimha-widget type="summary" amount="1200" inline-type="4"></qasimha-widget></div>
+        <div><div class="label">inline-type="5"</div><qasimha-widget type="summary" amount="1200" inline-type="5"></qasimha-widget></div>
+        <div>
+          <div class="label">amount="50" — below the merchant minimum, renders nothing:</div>
+          <qasimha-widget type="summary" amount="50" inline-type="2"></qasimha-widget>
+          <p class="note" data-ar="(العنصر أعلاه مخفي عمدًا: لا خطط لهذا المبلغ)" data-en="(the element above is intentionally hidden: no plans for this amount)">(العنصر أعلاه مخفي عمدًا: لا خطط لهذا المبلغ)</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var UNIT_PRICE = 1200;
+      var params = new URLSearchParams(location.search);
+      var lang = params.get('lang') === 'en' ? 'en' : 'ar';
+
+      function formatNumber(n) {
+        var halalas = Math.round(n * 100);
+        var whole = String(Math.floor(halalas / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+        var frac = halalas % 100;
+        return frac ? whole + '.' + (frac < 10 ? '0' + frac : frac) : whole;
+      }
+
+      function applyLang(next) {
+        lang = next;
+        document.documentElement.lang = next;
+        document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
+        document.title = next === 'ar' ? 'متجر تجريبي — سماعات لاسلكية' : 'Demo Store — Wireless headphones';
+        document.querySelectorAll('[data-ar][data-en]').forEach(function (node) {
+          node.textContent = node.getAttribute(next === 'ar' ? 'data-ar' : 'data-en');
+        });
+        window.qasimhaWidgetConfig.lang = next;
+        if (window.QasimhaWidget) window.QasimhaWidget.refresh();
+      }
+
+      document.getElementById('lang-toggle').addEventListener('click', function () {
+        applyLang(lang === 'ar' ? 'en' : 'ar');
+      });
+
+      document.getElementById('qty').addEventListener('change', function (event) {
+        var amount = UNIT_PRICE * Number(event.target.value);
+        document.getElementById('price-value').textContent = formatNumber(amount);
+        document.getElementById('main-summary').setAttribute('amount', String(amount));
+      });
+
+      applyLang(lang);
+
+      if (params.get('open') === '1') {
+        window.addEventListener('load', function () {
+          var host = document.getElementById('main-summary');
+          host.whenRendered().then(function () {
+            var link = host.shadowRoot && host.shadowRoot.querySelector('button.qw-link');
+            if (link) link.click();
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
